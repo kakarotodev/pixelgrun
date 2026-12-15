@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;user-select:none;-webkit-user-select:none}
+html,body{height:100%;overflow:hidden;background:#161033;color:#fff;font:bold 15px "Courier New",monospace;touch-action:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated}
+#ui{position:fixed;inset:0;display:flex;overflow:auto;padding:12px}#ui:empty{display:none}
+.box{margin:auto;text-align:center;background:#1d1547ee;border:4px solid #ffd23f;box-shadow:8px 8px 0 #ff3d81;padding:18px;width:min(440px,100%)}
+h1{font-size:clamp(36px,11vw,58px);color:#ffd23f;text-shadow:4px 4px 0 #ff3d81,8px 8px 0 #000;margin-bottom:16px;line-height:1}
+h2{color:#3ee6c1;margin-bottom:12px}p{margin:8px 0;line-height:1.4}
+button,select{font:inherit;color:#fff;background:#4a32b0;border:0;box-shadow:0 5px 0 #24165c;padding:10px;margin:5px;cursor:pointer;min-width:120px}
+button:hover{background:#ff3d81;transform:scale(1.05)}button:active{transform:translateY(5px);box-shadow:none}
+.big{display:block;width:90%;margin:8px auto}label{display:flex;justify-content:space-between;align-items:center}
+#hud{position:fixed;inset:env(safe-area-inset-top) 8px auto;text-shadow:2px 2px 0 #000;pointer-events:none;white-space:pre-line;line-height:1.5;padding-top:6px}
+#hud button{pointer-events:auto;position:absolute;right:0;top:6px;min-width:0}
+#hud .sc{position:absolute;right:0;top:56px;text-align:right;font-size:12px}
+#hud i{display:block;width:160px;height:12px;border:2px solid #fff;background:#500}#hud i b{display:block;height:100%;background:#4ade50}
+#touch{display:none}#trl{position:fixed;right:12px;bottom:calc(150px + env(safe-area-inset-bottom));min-width:0;opacity:.75}
